@@ -52,8 +52,7 @@ jobs:
         uses: actions/configure-pages@v5
       - name: Get Theme
         run: git submodule update --init --recursive
-      - name: Update theme to Latest commit
-        run: git submodule update --remote --merge
+      # the theme stays at the commit pinned in this repo (its latest needs a newer Hugo than the one above)
       - name: Build with Hugo
         run: |
           hugo \
