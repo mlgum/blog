@@ -1,4 +1,4 @@
-baseURL: "https://ubermensch.is-a.dev/blog"
+baseURL: "https://ubermensch.is-cool.dev/blog/"
 title: Ann Naser Nabil
 copyright: "© [Ann Naser Nabil](https://github.com/AnnNaserNabil)"
 theme: [hugo-PaperMod]
@@ -38,8 +38,15 @@ languages:
         - name: Tags
           url: tags/
           weight: 10
+        - name: Glyphsmith
+          url: https://glyphsmith.dev/
+          weight: 20
+        - name: Journal
+          url: https://nabil.iam.bd/
+          weight: 21
         - name: Find Me On
           url: https://bit.ly/m/Ubermensch
+          weight: 30
 
 outputs:
   home:
@@ -49,8 +56,8 @@ outputs:
 
 params:
   env: production
-  description: "Theme PaperMod - https://github.com/adityatelange/hugo-PaperMod"
-  author: Theme PaperMod
+  description: "Ann Naser Nabil's older blog: notes on Python libraries and machine learning tools. Newer writing lives at nabil.iam.bd and glyphsmith.dev."
+  author: Ann Naser Nabil
 
   defaultTheme: auto
   ShowShareButtons: true
@@ -62,7 +69,7 @@ params:
   ShowAllPagesInArchive: true
   ShowPageNums: true
   ShowToc: true
-  images: ["images/papermod-cover.png"]
+  images: ["images/og-newsroom.png"]
 
   profileMode:
     enabled: false
@@ -76,15 +83,12 @@ params:
         url: tags
 
   homeInfoParams:
-    Title: "Howdy"
+    Title: "Ann Naser Nabil"
     Content: >
-      👋 Welcome to my blog!
+      My older blog, from the newsroom chapter: notes on Python libraries and machine learning tools.
 
-      - **Here**  I write anything and everything I find usefull.
-
-      - Feel free to navigate to the posts and read .
-
-      - See you on the other side.
+      Newer writing is in the [journal at nabil.iam.bd](https://nabil.iam.bd/), and the research and
+      engineering work is at [Glyphsmith](https://glyphsmith.dev/).
 
   socialIcons:
     - name: github

@@ -8,7 +8,7 @@ tags: ["python", "ML", "code", "OpenSource"]
 categories: ["Python-library", "Open-Source"]
 series: ["Python Library"]
 cover:
-  image: content/posts/images/mlbench.jpeg
+  image: posts/images/mlbench.jpeg
   hiddenInList: true
 ShowToc: true
 TocOpen: true
